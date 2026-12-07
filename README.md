@@ -1,40 +1,21 @@
-![Arachn33d — Web & Technology](assets/header.png)
+# Arachn33d
 
-<h1 align="center">Arachn33d</h1>
+**Веснинов Янис Игоревич | Yanis Vesninov**
 
-<p align="center">
-  <strong>Web & Technology</strong><br>
-  Design · Development · Infrastructure · SEO
-</p>
+### Web & Technology
+Design · Development · Infrastructure · SEO
 
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
 ## About
 
-I work at the intersection of web technologies, design, development, infrastructure, and search engine optimization.
-
-My approach combines technical research, practical problem-solving, system thinking, and the effective use of AI-assisted tools.
-
-I’m interested in understanding how things work, building useful solutions, and connecting different areas of technology into coherent projects.
-
-</td>
-<td width="50%" valign="top">
+I work at the intersection of web technologies, design, development, infrastructure, and search engine optimization. My approach combines technical research, practical problem-solving, system thinking, and the effective use of AI-assisted tools. I’m interested in understanding how things work, building useful solutions, and connecting different areas of technology into coherent projects.
 
 ## Обо мне
 
-Работаю на пересечении веб-технологий, дизайна, разработки, инфраструктуры и поисковой оптимизации.
+Работаю на пересечении веб-технологий, дизайна, разработки, инфраструктуры и поисковой оптимизации. В моём подходе сочетаются технические исследования, практическое решение задач, системное мышление и эффективное использование инструментов разработки, в том числе с ИИ. Мне интересно разбираться в принципах работы технологий, создавать полезные решения и объединять разные технические направления в целостные проекты.
 
-В моём подходе сочетаются технические исследования, практическое решение задач, системное мышление и эффективное использование инструментов разработки в т.ч. с ИИ.
-
-Мне интересно разбираться в принципах работы технологий, создавать полезные решения и объединять разные технические направления в целостные проекты.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ## Areas of Expertise
 
@@ -45,9 +26,6 @@ I’m interested in understanding how things work, building useful solutions, an
 - AI-assisted development and workflow management
 - Technical documentation and educational materials
 
-</td>
-<td width="50%" valign="top">
-
 ## Направления
 
 - Веб-дизайн и разработка
@@ -57,19 +35,43 @@ I’m interested in understanding how things work, building useful solutions, an
 - Разработка с помощью ИИ и управление рабочими процессами
 - Техническая документация и учебные материалы
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
+## Open Source Projects
+
+A collection of open-source tools, utilities and practical projects developed across different areas of technology.
+
+### [SEO Tools](https://github.com/Arachn33d/SEO)
+
+Technical SEO utilities, website analysis and indexing monitoring.
+
+Инструменты технического SEO, анализа сайтов и мониторинга индексации.
+
+### Development Tools
+
+Software, scripts and utilities for development workflows.
+
+Программы, скрипты и вспомогательные инструменты для разработки.
+
+### Infrastructure Tools
+
+Linux, server administration and infrastructure utilities.
+
+Linux, серверное администрирование и инфраструктурные инструменты.
+
+### Design Resources
+
+Visual projects, graphics and creative resources.
+
+Графические проекты, визуальные материалы и творческие ресурсы.
+
+---
 
 ## Featured Project
 
 ### Green Willow
 
-[green-willow.ru](https://green-willow.ru/)
-
-A web project focused on technology, content, and practical implementation.
+[green-willow.ru](https://green-willow.ru/) — A web project focused on technology, content, and practical implementation.
 
 - Website architecture and design
 - Custom CMS development
@@ -77,16 +79,11 @@ A web project focused on technology, content, and practical implementation.
 - Technical SEO and optimization
 - AI-assisted development workflow
 
-</td>
-<td width="50%" valign="top">
-
 ## Избранный проект
 
 ### Зелёная ива
 
-[green-willow.ru](https://green-willow.ru/)
-
-Веб-проект, объединяющий технологии, контент и практическую реализацию.
+[green-willow.ru](https://green-willow.ru/) — Веб-проект, объединяющий технологии, контент и практическую реализацию.
 
 - Архитектура и дизайн сайта
 - Разработка собственной CMS
@@ -94,11 +91,7 @@ A web project focused on technology, content, and practical implementation.
 - Техническое SEO и оптимизация
 - Организация разработки с использованием ИИ
 
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
+---
 
 ## Technologies & Tools
 
@@ -108,9 +101,6 @@ A web project focused on technology, content, and practical implementation.
 - **Web:** HTML, CSS
 - **Tools:** Git
 
-</td>
-<td width="50%" valign="top">
-
 ## Технологии и инструменты
 
 - **Системы:** Linux
@@ -119,13 +109,8 @@ A web project focused on technology, content, and practical implementation.
 - **Веб-технологии:** HTML, CSS
 - **Инструменты:** Git
 
-</td>
-</tr>
-</table>
-
 ---
 
-<p align="center">
-  <strong>Exploring technology. Building solutions. Connecting ideas.</strong><br>
-  Исследую технологии. Создаю решения. Объединяю идеи.
-</p>
+*Exploring technology. Building solutions. Connecting ideas.*
+
+*Исследую технологии. Создаю решения. Объединяю идеи.*
