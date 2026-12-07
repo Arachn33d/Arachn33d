@@ -1,21 +1,41 @@
-# Arachn33d
+![Arachn33d — Web & Technology](assets/header.png)
 
-**Веснинов Янис Игоревич | Yanis Vesninov**
+<h1 align="center">Arachn33d</h1>
 
-### Web & Technology
-Design · Development · Infrastructure · SEO
+<p align="center">
+  <strong>Веснинов Янис Игоревич · Yanis Vesninov</strong><br>
+  <strong>Web & Technology</strong><br>
+  Design · Development · Infrastructure · SEO
+</p>
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## About
 
-I work at the intersection of web technologies, design, development, infrastructure, and search engine optimization. My approach combines technical research, practical problem-solving, system thinking, and the effective use of AI-assisted tools. I’m interested in understanding how things work, building useful solutions, and connecting different areas of technology into coherent projects.
+I work at the intersection of web technologies, design, development, infrastructure, and search engine optimization.
+
+My approach combines technical research, practical problem-solving, system thinking, and the effective use of AI-assisted tools.
+
+I’m interested in understanding how things work, building useful solutions, and connecting different areas of technology into coherent projects.
+
+</td>
+<td width="50%" valign="top">
 
 ## Обо мне
 
-Работаю на пересечении веб-технологий, дизайна, разработки, инфраструктуры и поисковой оптимизации. В моём подходе сочетаются технические исследования, практическое решение задач, системное мышление и эффективное использование инструментов разработки, в том числе с ИИ. Мне интересно разбираться в принципах работы технологий, создавать полезные решения и объединять разные технические направления в целостные проекты.
+Веснинов Янис Игоревич. Работаю на пересечении веб-технологий, дизайна, разработки, инфраструктуры и поисковой оптимизации.
 
----
+В моём подходе сочетаются технические исследования, практическое решение задач, системное мышление и эффективное использование инструментов разработки, в том числе с ИИ.
+
+Мне интересно разбираться в принципах работы технологий, создавать полезные решения и объединять разные технические направления в целостные проекты.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ## Areas of Expertise
 
@@ -26,6 +46,9 @@ I work at the intersection of web technologies, design, development, infrastruct
 - AI-assisted development and workflow management
 - Technical documentation and educational materials
 
+</td>
+<td width="50%" valign="top">
+
 ## Направления
 
 - Веб-дизайн и разработка
@@ -35,43 +58,68 @@ I work at the intersection of web technologies, design, development, infrastruct
 - Разработка с помощью ИИ и управление рабочими процессами
 - Техническая документация и учебные материалы
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ## Open Source Projects
 
-A collection of open-source tools, utilities and practical projects developed across different areas of technology.
+A collection of independent tools, utilities and practical projects.
 
-### [SEO Tools](https://github.com/Arachn33d/SEO)
+**[SEO Tools](https://github.com/Arachn33d/SEO)**
 
-Technical SEO utilities, website analysis and indexing monitoring.
+Technical SEO, website analysis and indexing monitoring.
 
-Инструменты технического SEO, анализа сайтов и мониторинга индексации.
+**Development Tools**
 
-### Development Tools
+Software and utilities for development workflows.
 
-Software, scripts and utilities for development workflows.
-
-Программы, скрипты и вспомогательные инструменты для разработки.
-
-### Infrastructure Tools
+**Infrastructure Tools**
 
 Linux, server administration and infrastructure utilities.
 
-Linux, серверное администрирование и инфраструктурные инструменты.
+**Design Resources**
 
-### Design Resources
+Visual projects and creative resources.
 
-Visual projects, graphics and creative resources.
+</td>
+<td width="50%" valign="top">
 
-Графические проекты, визуальные материалы и творческие ресурсы.
+## Открытые проекты
 
----
+Коллекция самостоятельных программ, утилит и практических разработок.
+
+**[SEO Tools](https://github.com/Arachn33d/SEO)**
+
+Техническое SEO, анализ сайтов и мониторинг индексации.
+
+**Development Tools**
+
+Программы и инструменты для разработки.
+
+**Infrastructure Tools**
+
+Linux, серверное администрирование и инфраструктура.
+
+**Design Resources**
+
+Графические проекты и творческие материалы.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ## Featured Project
 
 ### Green Willow
 
-[green-willow.ru](https://green-willow.ru/) — A web project focused on technology, content, and practical implementation.
+[green-willow.ru](https://green-willow.ru/)
+
+A web project focused on technology, content, and practical implementation.
 
 - Website architecture and design
 - Custom CMS development
@@ -79,11 +127,16 @@ Visual projects, graphics and creative resources.
 - Technical SEO and optimization
 - AI-assisted development workflow
 
+</td>
+<td width="50%" valign="top">
+
 ## Избранный проект
 
 ### Зелёная ива
 
-[green-willow.ru](https://green-willow.ru/) — Веб-проект, объединяющий технологии, контент и практическую реализацию.
+[green-willow.ru](https://green-willow.ru/)
+
+Веб-проект, объединяющий технологии, контент и практическую реализацию.
 
 - Архитектура и дизайн сайта
 - Разработка собственной CMS
@@ -91,7 +144,11 @@ Visual projects, graphics and creative resources.
 - Техническое SEO и оптимизация
 - Организация разработки с использованием ИИ
 
----
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ## Technologies & Tools
 
@@ -101,6 +158,9 @@ Visual projects, graphics and creative resources.
 - **Web:** HTML, CSS
 - **Tools:** Git
 
+</td>
+<td width="50%" valign="top">
+
 ## Технологии и инструменты
 
 - **Системы:** Linux
@@ -109,8 +169,13 @@ Visual projects, graphics and creative resources.
 - **Веб-технологии:** HTML, CSS
 - **Инструменты:** Git
 
+</td>
+</tr>
+</table>
+
 ---
 
-*Exploring technology. Building solutions. Connecting ideas.*
-
-*Исследую технологии. Создаю решения. Объединяю идеи.*
+<p align="center">
+  <strong>Exploring technology. Building solutions. Connecting ideas.</strong><br>
+  Исследую технологии. Создаю решения. Объединяю идеи.
+</p>
