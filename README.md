@@ -80,10 +80,6 @@ Linux, server administration and infrastructure utilities.
 
 Visual design, digital illustration, creative projects, and Telegram sticker packs.
 
-[**Dreamstime Portfolio**](https://www.dreamstime.com/yanisgw_info#res26107708)
-
-Photography, illustrations, graphics, and AI-generated visual content.
-
 </td>
 <td width="50%" valign="top">
 
@@ -107,12 +103,26 @@ Linux, серверное администрирование и инфрастр
 
 Графические проекты, цифровая иллюстрация, творческие материалы и стикеры для Telegram.
 
-[**Портфолио Dreamstime**](https://www.dreamstime.com/yanisgw_info#res26107708)
+</td>
+</tr>
+
+<tr> <td width="50%" valign="top">
+
+## Dreamstime Portfolio
+
+[dreamstime.com](https://www.dreamstime.com/yanisgw_info#res26107708)
+
+Photography, illustrations, graphics, and AI-generated visual content.
+
+</td> <td width="50%" valign="top">
+
+## Портфолио Dreamstime
+
+[dreamstime.com](https://www.dreamstime.com/yanisgw_info#res26107708)
 
 Фотографии, иллюстрации, графика и визуальные материалы, созданные с использованием ИИ.
 
-</td>
-</tr>
+</td> </tr>
 
 <tr> <td width="50%" valign="top">
 
