@@ -1,12 +1,12 @@
 ![Arachn33d — Web & Technology](assets/header.png)
 
-\<h1 align="center">Arachn33d\</h1>
+<h1 align="center">Arachn33d</h1>
 
-\<p align="center">   \<strong>Веснинов Янис Игоревич · Yanis Vesninov\</strong>\<br>   \<strong>Web & Technology\</strong>\<br>   Design · Development · Infrastructure · SEO \</p>
+<p align="center">   <strong>Веснинов Янис Игоревич · Yanis Vesninov</strong><br>   <strong>Web & Technology</strong><br>   Design · Development · Infrastructure · SEO </p>
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## About
 
@@ -16,8 +16,8 @@ My approach combines technical research, practical problem-solving, system think
 
 I’m interested in understanding how things work, building useful solutions, and connecting different areas of technology into coherent projects.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ## Обо мне
 
@@ -27,11 +27,11 @@ I’m interested in understanding how things work, building useful solutions, an
 
 Мне интересно разбираться в принципах работы технологий, создавать полезные решения и объединять разные технические направления в целостные проекты.
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ## Areas of Expertise
 
@@ -42,8 +42,8 @@ I’m interested in understanding how things work, building useful solutions, an
 - AI-assisted development and workflow management
 - Technical documentation and educational materials
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ## Направления
 
@@ -54,11 +54,11 @@ I’m interested in understanding how things work, building useful solutions, an
 - Разработка с помощью ИИ и управление рабочими процессами
 - Техническая документация и учебные материалы
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr>
-\<td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ## Open Source Projects
 
@@ -84,8 +84,8 @@ Visual design, digital illustration, creative projects, and Telegram sticker pac
 
 Photography, illustrations, graphics, and AI-generated visual content.
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ## Открытые проекты
 
@@ -111,10 +111,10 @@ Linux, серверное администрирование и инфрастр
 
 Фотографии, иллюстрации, графика и визуальные материалы, созданные с использованием ИИ.
 
-\</td>
-\</tr>
+</td>
+</tr>
 
-\<tr> \<td width="50%" valign="top">
+<tr> <td width="50%" valign="top">
 
 ## Featured Project
 
@@ -130,7 +130,7 @@ A web project focused on technology, content, and practical implementation.
 - Technical SEO and optimization
 - AI-assisted development workflow
 
-\</td> \<td width="50%" valign="top">
+</td> <td width="50%" valign="top">
 
 ## Избранный проект
 
@@ -146,9 +146,9 @@ A web project focused on technology, content, and practical implementation.
 - Техническое SEO и оптимизация
 - Организация разработки с использованием ИИ
 
-\</td> \</tr>
+</td> </tr>
 
-\<tr> \<td width="50%" valign="top">
+<tr> <td width="50%" valign="top">
 
 ## Technologies & Tools
 
@@ -158,8 +158,8 @@ A web project focused on technology, content, and practical implementation.
 - **Web:** HTML, CSS
 - **Tools:** Git
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ## Технологии и инструменты
 
@@ -169,14 +169,14 @@ A web project focused on technology, content, and practical implementation.
 - **Веб-технологии:** HTML, CSS
 - **Инструменты:** Git
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Exploring technology. Building solutions. Connecting ideas.\</strong>\<br>
+<p align="center">
+&#x20; <strong>Exploring technology. Building solutions. Connecting ideas.</strong><br>
 &#x20; Исследую технологии. Создаю решения. Объединяю идеи.
-\</p>
+</p>
 
