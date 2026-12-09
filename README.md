@@ -1,16 +1,12 @@
 ![Arachn33d — Web & Technology](assets/header.png)
 
-<h1 align="center">Arachn33d</h1>
+\<h1 align="center">Arachn33d\</h1>
 
-<p align="center">
-  <strong>Веснинов Янис Игоревич · Yanis Vesninov</strong><br>
-  <strong>Web & Technology</strong><br>
-  Design · Development · Infrastructure · SEO
-</p>
+\<p align="center">   \<strong>Веснинов Янис Игоревич · Yanis Vesninov\</strong>\<br>   \<strong>Web & Technology\</strong>\<br>   Design · Development · Infrastructure · SEO \</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ## About
 
@@ -20,8 +16,8 @@ My approach combines technical research, practical problem-solving, system think
 
 I’m interested in understanding how things work, building useful solutions, and connecting different areas of technology into coherent projects.
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ## Обо мне
 
@@ -31,11 +27,11 @@ I’m interested in understanding how things work, building useful solutions, an
 
 Мне интересно разбираться в принципах работы технологий, создавать полезные решения и объединять разные технические направления в целостные проекты.
 
-</td>
-</tr>
+\</td>
+\</tr>
 
-<tr>
-<td width="50%" valign="top">
+\<tr>
+\<td width="50%" valign="top">
 
 ## Areas of Expertise
 
@@ -46,8 +42,8 @@ I’m interested in understanding how things work, building useful solutions, an
 - AI-assisted development and workflow management
 - Technical documentation and educational materials
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ## Направления
 
@@ -58,60 +54,67 @@ I’m interested in understanding how things work, building useful solutions, an
 - Разработка с помощью ИИ и управление рабочими процессами
 - Техническая документация и учебные материалы
 
-</td>
-</tr>
+\</td>
+\</tr>
 
-<tr>
-<td width="50%" valign="top">
+\<tr>
+\<td width="50%" valign="top">
 
 ## Open Source Projects
 
 A collection of independent tools, utilities and practical projects.
 
-**[SEO Tools](https://github.com/Arachn33d/SEO)**
+[**SEO Tools**](https://github.com/Arachn33d/SEO)
 
 Technical SEO, website analysis and indexing monitoring.
 
-**Development Tools**
+[**Development Tools**](https://github.com/Arachn33d)
 
 Software and utilities for development workflows.
 
-**Infrastructure Tools**
+[**Infrastructure Tools**](https://github.com/Arachn33d)
 
 Linux, server administration and infrastructure utilities.
 
-**Design Resources**
+[**Design Resources**](https://github.com/Arachn33d/Design)
 
-Visual projects and creative resources.
+Visual design, digital illustration, creative projects, and Telegram sticker packs.
 
-</td>
-<td width="50%" valign="top">
+[**Dreamstime Portfolio**](https://www.dreamstime.com/yanisgw_info#res26107708)
+
+Photography, illustrations, graphics, and AI-generated visual content.
+
+\</td>
+\<td width="50%" valign="top">
 
 ## Открытые проекты
 
 Коллекция самостоятельных программ, утилит и практических разработок.
 
-**[SEO Tools](https://github.com/Arachn33d/SEO)**
+[**SEO Tools**](https://github.com/Arachn33d/SEO)
 
 Техническое SEO, анализ сайтов и мониторинг индексации.
 
-**Development Tools**
+[**Development Tools**](https://github.com/Arachn33d)
 
 Программы и инструменты для разработки.
 
-**Infrastructure Tools**
+[**Infrastructure Tools**](https://github.com/Arachn33d)
 
 Linux, серверное администрирование и инфраструктура.
 
-**Design Resources**
+[**Design Resources**](https://github.com/Arachn33d/Design)
 
-Графические проекты и творческие материалы.
+Графические проекты, цифровая иллюстрация, творческие материалы и стикеры для Telegram.
 
-</td>
-</tr>
+[**Портфолио Dreamstime**](https://www.dreamstime.com/yanisgw_info#res26107708)
 
-<tr>
-<td width="50%" valign="top">
+Фотографии, иллюстрации, графика и визуальные материалы, созданные с использованием ИИ.
+
+\</td>
+\</tr>
+
+\<tr> \<td width="50%" valign="top">
 
 ## Featured Project
 
@@ -127,8 +130,7 @@ A web project focused on technology, content, and practical implementation.
 - Technical SEO and optimization
 - AI-assisted development workflow
 
-</td>
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ## Избранный проект
 
@@ -144,11 +146,9 @@ A web project focused on technology, content, and practical implementation.
 - Техническое SEO и оптимизация
 - Организация разработки с использованием ИИ
 
-</td>
-</tr>
+\</td> \</tr>
 
-<tr>
-<td width="50%" valign="top">
+\<tr> \<td width="50%" valign="top">
 
 ## Technologies & Tools
 
@@ -158,8 +158,8 @@ A web project focused on technology, content, and practical implementation.
 - **Web:** HTML, CSS
 - **Tools:** Git
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ## Технологии и инструменты
 
@@ -169,13 +169,14 @@ A web project focused on technology, content, and practical implementation.
 - **Веб-технологии:** HTML, CSS
 - **Инструменты:** Git
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
 ---
 
-<p align="center">
-  <strong>Exploring technology. Building solutions. Connecting ideas.</strong><br>
-  Исследую технологии. Создаю решения. Объединяю идеи.
-</p>
+\<p align="center">
+&#x20; \<strong>Exploring technology. Building solutions. Connecting ideas.\</strong>\<br>
+&#x20; Исследую технологии. Создаю решения. Объединяю идеи.
+\</p>
+
