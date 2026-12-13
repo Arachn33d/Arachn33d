@@ -2,7 +2,11 @@
 
 <h1 align="center">Arachn33d</h1>
 
-<p align="center">   <strong>Веснинов Янис Игоревич · Yanis Vesninov</strong><br>   <strong>Web & Technology</strong><br>   Design · Development · Infrastructure · SEO </p>
+<p align="center">
+  <strong>Веснинов Янис Игоревич · Yanis Vesninov</strong><br>
+  <strong>Web & Technology</strong><br>
+  Design · Development · Infrastructure · SEO
+</p>
 
 <table>
 <tr>
@@ -106,7 +110,8 @@ Linux, серверное администрирование и инфрастр
 </td>
 </tr>
 
-<tr> <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ## Dreamstime Portfolio
 
@@ -114,7 +119,8 @@ Linux, серверное администрирование и инфрастр
 
 Photography, illustrations, graphics, and AI-generated visual content.
 
-</td> <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ## Портфолио Dreamstime
 
@@ -122,9 +128,15 @@ Photography, illustrations, graphics, and AI-generated visual content.
 
 Фотографии, иллюстрации, графика и визуальные материалы, созданные с использованием ИИ.
 
-</td> </tr>
+</td>
+</tr>
+</table>
 
-<tr> <td width="50%" valign="top">
+![Green Willow — Emerald Fantasy, Steampunk and Cyberpunk](assets/green-willow.png)
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ## Featured Project
 
@@ -140,7 +152,8 @@ A web project focused on technology, content, and practical implementation.
 - Technical SEO and optimization
 - AI-assisted development workflow
 
-</td> <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ## Избранный проект
 
@@ -156,9 +169,11 @@ A web project focused on technology, content, and practical implementation.
 - Техническое SEO и оптимизация
 - Организация разработки с использованием ИИ
 
-</td> </tr>
+</td>
+</tr>
 
-<tr> <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ## Technologies & Tools
 
@@ -186,7 +201,6 @@ A web project focused on technology, content, and practical implementation.
 ---
 
 <p align="center">
-&#x20; <strong>Exploring technology. Building solutions. Connecting ideas.</strong><br>
-&#x20; Исследую технологии. Создаю решения. Объединяю идеи.
+  <strong>Exploring technology. Building solutions. Connecting ideas.</strong><br>
+  Исследую технологии. Создаю решения. Объединяю идеи.
 </p>
-
