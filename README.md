@@ -8,7 +8,11 @@
   Design · Development · Infrastructure · SEO
 </p>
 
+
+![Green Willow — Emerald Fantasy, Steampunk and Cyberpunk](assets/who_i_am.png)
+
 <table>
+<tr>
 <tr>
 <td width="50%" valign="top">
 
