@@ -9,7 +9,7 @@
 </p>
 
 
-![Green Willow — Emerald Fantasy, Steampunk and Cyberpunk](assets/who_i_am.png)
+![Who I am?](assets/who_i_am.png)
 
 <table>
 <tr>
@@ -37,7 +37,11 @@ I’m interested in understanding how things work, building useful solutions, an
 
 </td>
 </tr>
+</table>
 
+![Areas of Expertise](assets/areas.png)
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
