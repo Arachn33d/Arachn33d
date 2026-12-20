@@ -68,7 +68,11 @@ I’m interested in understanding how things work, building useful solutions, an
 
 </td>
 </tr>
+</table>
 
+![Open Source Projects](assets/open_projects.png)
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
