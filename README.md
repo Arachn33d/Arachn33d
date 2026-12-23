@@ -121,7 +121,11 @@ Linux, серверное администрирование и инфрастр
 
 </td>
 </tr>
+</table>
 
+![Dreamstime Portfolio](assets/dreamstime.png)
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
